@@ -1,0 +1,50 @@
+# ------------------------------------------------------
+# Unreal Engine Git Ignore
+# Keep: Source/, Config/, Content/, .uproject
+# Ignore: Build artifacts, user-specific, editor caches
+# ------------------------------------------------------
+
+# Build folders
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# Compiled project files
+*.sln
+*.suo
+*.xcodeproj
+*.xcworkspace
+*.xcuserdata/
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+*.ipch
+
+# IDE / Editor
+.vscode/
+.idea/
+*.iml
+
+# Logs and backups
+*.log
+*.vspscc
+*_i.c
+*_p.c
+*.ncb
+*.aps
+*.opt
+*.csproj
+*.VCXProj
+*.VCXProj.*.user
+*.VCXProj.filters
+*.bak
+
+# OS-specific
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Other temp
+Build/
